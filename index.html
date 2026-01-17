@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhinofence Fencing Zimbabwe | High Security Solutions</title>
+    <meta name="description" content="Professional fencing and gate contractors in Harare. Specializing in Clear View, Palisade, and Electric fencing.">
+
+    <meta property="og:title" content="Rhinofence Fencing Zimbabwe">
+    <meta property="og:description" content="Supply and installation of high-security fencing.">
+    <meta property="og:type" content="website">
+
+    <style>
+        :root {
+            --oxford-blue: #00006A;
+            --honey-yellow: #FDE078;
+            --white: #ffffff;
+            --light-grey: #f4f4f4;
+            --text: #1f2937;
+            --muted: rgba(255,255,255,0.85);
+            --shadow: 0 10px 30px rgba(0,0,0,0.12);
+            --transition: all 0.25s ease;
+            --radius: 14px;
+            --container: 1200px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        .container { max-width: var(--container); margin: 0 auto; padding: 0 1.25rem; }
+
+        /* Navigation */
+        nav {
+            background: rgba(0,0,106,0.92);
+            backdrop-filter: blur(10px);
+            padding: 0.9rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            color: var(--honey-yellow);
+            font-weight: 800;
+            font-size: 1.05rem;
+            text-decoration: none;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: none;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: rgba(255,255,255,0.95);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 8px 10px;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover { background: rgba(253,224,120,0.18); color: var(--white); }
+
+        .nav-cta {
+            display: flex;
+            gap: 0.6rem;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .nav-cta a {
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 12px;
+            padding: 10px 12px;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            line-height: 1;
+        }
+
+        .nav-call { color: var(--white); border: 1px solid rgba(255,255,255,0.25); }
+        .nav-call:hover { border-color: rgba(255,255,255,0.5); transform: translateY(-1px); }
+
+        .nav-quote { background: var(--honey-yellow); color: var(--oxford-blue); }
+        .nav-quote:hover { filter: brightness(0.98); transform: translateY(-1px); }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            color: var(--white);
+            padding: 4.2rem 0 3.2rem;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(0,0,106,0.5) 0%, rgba(0,0,106,0.3) 100%);
+            z-index: 1;
+        }
+
+        .hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            min-width: 100%;
+            height: 100%;
+            min-height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            /* Optimize for mobile */
+            -webkit-transform: translate(-50%, -50%) scale(1.05);
+            transform: translate(-50%, -50%) scale(1.05);
+        }
+        
+        /* Ensure content is visible on all devices */
+        @media (max-width: 767px) {
+            .hero {
+                padding: 3.5rem 0 2.5rem;
+            }
+            .hero-video {
+                width: auto;
+                height: 100%;
+                min-width: 100%;
+                min-height: 100%;
+            }
+        }
+        
+        /* Prevent video from being too tall on mobile */
+        @media (max-height: 600px) and (orientation: landscape) {
+            .hero {
+                min-height: 100vh;
+            }
+        }
+
+        .hero-inner {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.6rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 { font-size: 2.2rem; margin-bottom: 0.8rem; color: var(--honey-yellow); line-height: 1.1; }
+        .hero p { margin-bottom: 1.2rem; font-size: 1.05rem; color: var(--muted); }
+
+        .hero-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin: 1.2rem 0 0;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.09);
+            border: 1px solid rgba(255,255,255,0.12);
+            color: rgba(255,255,255,0.92);
+            padding: 8px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 18px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 800;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            line-height: 1;
+        }
+
+        .btn-primary { background: var(--honey-yellow); color: var(--oxford-blue); }
+        .btn-primary:hover { transform: translateY(-1px); }
+        .btn-primary:active { transform: scale(0.98); }
+
+        .btn-ghost {
+            background: transparent;
+            color: rgba(255,255,255,0.95);
+            border: 1px solid rgba(255,255,255,0.25);
+        }
+        .btn-ghost:hover { border-color: rgba(255,255,255,0.5); transform: translateY(-1px); }
+
+        .hero-actions { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+
+        /* Sections */
+        .section { padding: 3.2rem 0; }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--oxford-blue);
+            position: relative;
+            letter-spacing: 0.2px;
+        }
+        .section-title::after { content: ''; display: block; width: 56px; height: 3px; background: var(--honey-yellow); margin: 12px auto 0; border-radius: 3px; }
+
+        .section-subtitle {
+            max-width: 760px;
+            margin: -1.15rem auto 2rem;
+            text-align: center;
+            color: #4b5563;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.2rem;
+        }
+
+        .service-card {
+            border: 1px solid rgba(0,0,0,0.08);
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: var(--transition);
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .service-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+
+        .image-placeholder {
+            width: 100%;
+            height: 190px;
+            background:
+                radial-gradient(900px 240px at 10% 20%, rgba(253,224,120,0.35), transparent 40%),
+                linear-gradient(135deg, rgba(0,0,106,0.12), rgba(0,0,106,0.03));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(0,0,0,0.55);
+            font-style: italic;
+            font-weight: 600;
+        }
+
+        .card-content { padding: 1.2rem 1.2rem 1.3rem; }
+        .card-content h3 { color: var(--oxford-blue); margin-bottom: 0.4rem; font-size: 1.15rem; }
+        .price { font-weight: 900; color: #b91c1c; font-size: 1.15rem; display: block; margin: 0.75rem 0; }
+        .card-content p { color: #374151; }
+
+        .card-footer { margin-top: 1rem; display: flex; gap: 0.7rem; flex-wrap: wrap; }
+
+        .btn-small {
+            padding: 10px 12px;
+            font-size: 0.95rem;
+            border-radius: 12px;
+        }
+
+        /* Why Us */
+        .why {
+            background: linear-gradient(180deg, rgba(0,0,106,1), rgba(0,0,106,0.98));
+            color: var(--white);
+        }
+
+        .why .section-title { color: var(--honey-yellow); }
+        .why .section-title::after { background: rgba(253,224,120,0.9); }
+        .why .section-subtitle { color: rgba(255,255,255,0.85); }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .why-card {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: var(--radius);
+            padding: 1.2rem;
+            min-height: 140px;
+            transition: var(--transition);
+        }
+
+        .why-card:hover { transform: translateY(-2px); background: rgba(255,255,255,0.08); }
+        .why-card h3 { margin-bottom: 0.4rem; font-size: 1.05rem; color: rgba(253,224,120,0.95); }
+        .why-card p { color: rgba(255,255,255,0.88); }
+
+        /* Contact */
+        .contact-container {
+            background: var(--light-grey);
+            border-radius: var(--radius);
+            padding: 1.4rem;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.2rem;
+            align-items: start;
+        }
+
+        .contact-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 1.2rem;
+            border: 1px solid rgba(0,0,0,0.08);
+        }
+
+        .contact-card h3 { color: var(--oxford-blue); margin-bottom: 0.6rem; }
+        .contact-meta { color: #374151; }
+        .contact-meta a { color: var(--oxford-blue); font-weight: 800; text-decoration: none; }
+        .contact-meta a:hover { text-decoration: underline; }
+
+        label { display: block; font-weight: 800; color: #111827; margin: 0 0 0.4rem; }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 0.95rem;
+            border: 1px solid rgba(0,0,0,0.18);
+            border-radius: 12px;
+            outline: none;
+            background: var(--white);
+            transition: var(--transition);
+        }
+        input:focus, textarea:focus { border-color: rgba(0,0,106,0.5); box-shadow: 0 0 0 4px rgba(0,0,106,0.12); }
+
+        .form-note { color: #4b5563; font-size: 0.95rem; margin-top: 0.6rem; }
+
+        .toast {
+            position: fixed;
+            left: 50%;
+            bottom: 18px;
+            transform: translateX(-50%);
+            background: rgba(17,24,39,0.95);
+            color: rgba(255,255,255,0.95);
+            padding: 12px 14px;
+            border-radius: 999px;
+            box-shadow: var(--shadow);
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition);
+            z-index: 1200;
+            max-width: calc(100% - 24px);
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .toast.show { opacity: 1; transform: translateX(-50%) translateY(-6px); }
+
+        /* Footer */
+        footer { background: var(--oxford-blue); color: var(--white); padding: 2.6rem 0; text-align: center; }
+        .footer-links a { color: var(--honey-yellow); text-decoration: none; margin: 0 10px; display: inline-block; margin-top: 10px; font-weight: 700; }
+        .footer-links a:hover { text-decoration: underline; }
+
+        /* Floating WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 18px;
+            right: 18px;
+            background: #25d366;
+            color: white;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            box-shadow: 2px 2px 14px rgba(0,0,0,0.22);
+            z-index: 1100;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .whatsapp-float:hover { transform: translateY(-2px); filter: brightness(0.98); }
+
+        .whatsapp-label {
+            position: absolute;
+            right: 64px;
+            background: rgba(0,0,0,0.82);
+            padding: 6px 10px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 800;
+            opacity: 0;
+            transform: translateX(10px);
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .whatsapp-float:hover .whatsapp-label { opacity: 1; transform: translateX(0); }
+
+        /* Reveal animations */
+        .reveal { opacity: 0; transform: translateY(14px); transition: 0.6s ease; }
+        .reveal.in { opacity: 1; transform: translateY(0); }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            * { transition: none !important; }
+            .reveal { opacity: 1; transform: none; }
+        }
+
+        /* Responsive */
+        @media (min-width: 768px) {
+            .hero { padding: 5.2rem 0 4.2rem; }
+            .hero h1 { font-size: 3.3rem; }
+            .hero p { font-size: 1.12rem; }
+            .nav-links { display: flex; }
+            .hero-inner { grid-template-columns: 1.2fr 0.8fr; }
+            .contact-grid { grid-template-columns: 1fr 1fr; }
+            .contact-container { padding: 2rem; }
+            .section { padding: 4.4rem 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-inner">
+            <a href="#top" class="logo" aria-label="Rhinofence Zimbabwe home">RHINOFENCE ZIMBABWE</a>
+
+            <div class="nav-links" aria-label="Primary">
+                <a href="#services">Services</a>
+                <a href="#why">Why Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-cta">
+                <a class="nav-call" href="tel:+263714194324" aria-label="Call Rhinofence">Call Now</a>
+                <a class="nav-quote" href="#contact" aria-label="Get a free quote">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="top" class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="videos/Video Project.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="container hero-inner">
+            <div>
+                <h1>High Security Fencing Solutions</h1>
+                <p>Premium supply and installation services in Harare and across Zimbabwe. Clear View, Palisade, and Electric fencing done professionally.</p>
+
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Get A Free Quote</a>
+                    <a href="tel:+263714194324" class="btn btn-ghost">Call: +263 714 194 324</a>
+                </div>
+
+                <div class="hero-badges" aria-label="Highlights">
+                    <span class="badge">Fast Quotations</span>
+                    <span class="badge">Durable Materials</span>
+                    <span class="badge">Professional Team</span>
+                </div>
+            </div>
+
+            <div class="reveal" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: var(--radius); padding: 1.2rem;">
+                <div style="color: rgba(255,255,255,0.9); font-weight: 900; font-size: 1.05rem; margin-bottom: 0.4rem;">Service Areas</div>
+                <div style="color: rgba(255,255,255,0.85); font-size: 0.95rem; line-height: 1.5;">
+                    Nationwide Coverage • Harare & Surrounds • Bulawayo Region • Midlands • Manicaland •
+                    Masvingo • Matabeleland • Mashonaland • Major Towns & Cities
+                </div>
+                <div style="height: 12px;"></div>
+                <div style="color: rgba(255,255,255,0.9); font-weight: 900; font-size: 1.05rem; margin-bottom: 0.4rem;">Hours</div>
+                <div style="color: rgba(255,255,255,0.85);">Mon–Sat: 8:00–17:00</div>
+                <div style="height: 12px;"></div>
+                <a class="btn btn-primary" style="width: 100%;" href="#contact">Request Pricing</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Transparent pricing, quality workmanship, and security-first installations.</p>
+
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>Clear View Fence (2.1m)</h3>
+                            <span class="price">US$45.00 / meter</span>
+                            <p>High security, 2.1m height; supply and installation included.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="Clear View Fence (2.1m)">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>Clear View Fence (1.8m)</h3>
+                            <span class="price">US$43.00 / meter</span>
+                            <p>High security, 1.8m height; supply and installation included.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="Clear View Fence (1.8m)">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>3D Clear View Fence</h3>
+                            <span class="price">US$40.00 / meter</span>
+                            <p>Includes welded spikes on top; supply and installation included.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="3D Clear View Fence">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>Clear View Fence Insert</h3>
+                            <span class="price">US$50.00 / meter</span>
+                            <p>High security insert for existing structures; supply and installation.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="Clear View Fence Insert">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>Clear View + Razor Wire</h3>
+                            <span class="price">US$50.00 / meter</span>
+                            <p>High security mesh with razor wire topping; supply and installation.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="Clear View + Razor Wire">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>Clear View + Electric Fence</h3>
+                            <span class="price">US$55.00 / meter</span>
+                            <p>High security mesh with electric fence topping; supply and installation.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="Clear View + Electric Fence">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>Palisade Fence</h3>
+                            <span class="price">US$45.00 / meter</span>
+                            <p>30x30 angle iron; supply and installation included.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="Palisade Fence">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>Diamond Mesh Fence</h3>
+                            <span class="price">US$8.00 / meter</span>
+                            <p>1.8m height, 2.5mm thickness; supply and installation included.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="Diamond Mesh Fence">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal">
+                        <div class="image-placeholder">Image coming soon...</div>
+                        <div class="card-content">
+                            <h3>High Security Razor Wire</h3>
+                            <span class="price">US$6.00 / meter</span>
+                            <p>Full galvanized coating; supply and installation included.</p>
+                            <div class="card-footer">
+                                <a class="btn btn-primary btn-small" href="#contact" data-service="High Security Razor Wire">Get Quote</a>
+                                <a class="btn btn-ghost btn-small" href="https://wa.me/263714194324" target="_blank" rel="noopener">WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why" class="section why">
+            <div class="container">
+                <h2 class="section-title">Why Choose Us?</h2>
+                <p class="section-subtitle">Security is only as strong as the installation. We focus on quality, durability and clean finishing.</p>
+
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <h3>Professional Installation</h3>
+                        <p>Experienced team with reliable workmanship and attention to detail.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <h3>Competitive Pricing (USD)</h3>
+                        <p>Clear pricing per meter and honest quotations.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <h3>Durable Materials</h3>
+                        <p>High-quality components selected for strength and longevity.</p>
+                    </div>
+                    <div class="why-card reveal">
+                        <h3>Harare & Surrounding Areas</h3>
+                        <p>We serve Harare and nearby locations across Zimbabwe.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Tell us what you need and we’ll respond with a quotation.</p>
+
+                <div class="contact-container reveal">
+                    <div class="contact-grid">
+                        <div class="contact-card">
+                            <h3>Business Details</h3>
+                            <div class="contact-meta">
+                                <div><strong>Location:</strong> Jason Moyo Ave, Harare, Zimbabwe</div>
+                                <div style="height: 10px;"></div>
+                                <div><strong>Phone:</strong> <a href="tel:+263714194324">+263 714 194 324</a></div>
+                                <div><strong>Email:</strong> <a href="mailto:rhinofencefecingzimbabwe@gmail.com">rhinofencefecingzimbabwe@gmail.com</a></div>
+                                <div style="height: 10px;"></div>
+                                <div><a href="https://maps.google.com/?q=Jason+Moyo+Ave+Harare" target="_blank" rel="noopener">View on Google Maps</a></div>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <h3>Get a Quote</h3>
+                            <form id="quote-form">
+                                <label for="name">Your Name</label>
+                                <input id="name" name="name" type="text" placeholder="Your Name" autocomplete="name" required>
+
+                                <label for="phone">Phone Number</label>
+                                <input id="phone" name="phone" type="tel" placeholder="Phone Number" autocomplete="tel" required>
+
+                                <label for="message">How can we help you?</label>
+                                <textarea id="message" name="message" rows="4" placeholder="e.g. Clear View Fence for 25m perimeter in Harare" required></textarea>
+
+                                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                                <div class="form-note">This will open WhatsApp with your message (recommended). Email opens as a fallback.</div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Rhinofence Fencing Zimbabwe</p>
+            <div class="footer-links">
+                <a href="mailto:rhinofencefecingzimbabwe@gmail.com">Email Us</a> |
+                <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> |
+                <a href="https://maps.google.com/?q=Jason+Moyo+Ave+Harare" target="_blank" rel="noopener">View on Google Maps</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/263714194324" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with Rhinofence on WhatsApp">
+        <span class="whatsapp-label">WhatsApp</span>
+        <span aria-hidden="true">💬</span>
+    </a>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script>
+        (function () {
+            const toastEl = document.getElementById('toast');
+            const form = document.getElementById('quote-form');
+            const messageEl = document.getElementById('message');
+
+            function showToast(text) {
+                if (!toastEl) return;
+                toastEl.textContent = text;
+                toastEl.classList.add('show');
+                window.clearTimeout(showToast._t);
+                showToast._t = window.setTimeout(() => toastEl.classList.remove('show'), 3200);
+            }
+
+            function buildWhatsAppLink(text) {
+                const phone = '263714194324';
+                return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+            }
+
+            // Pre-fill message when clicking "Get Quote" on a service card
+            document.querySelectorAll('[data-service]').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const service = btn.getAttribute('data-service');
+                    if (!service || !messageEl) return;
+                    const existing = messageEl.value.trim();
+                    const next = existing ? existing : `Hello, I would like a quote for: ${service}.`;
+                    messageEl.value = next;
+                });
+            });
+
+            // Smooth reveal animations
+            const revealEls = Array.from(document.querySelectorAll('.reveal'));
+            if ('IntersectionObserver' in window) {
+                const io = new IntersectionObserver((entries) => {
+                    entries.forEach((e) => {
+                        if (e.isIntersecting) {
+                            e.target.classList.add('in');
+                            io.unobserve(e.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+
+                revealEls.forEach((el) => io.observe(el));
+            } else {
+                revealEls.forEach((el) => el.classList.add('in'));
+            }
+
+            // Form -> WhatsApp (recommended) then fallback to email
+            form?.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('name')?.value?.trim() || '';
+                const phone = document.getElementById('phone')?.value?.trim() || '';
+                const msg = document.getElementById('message')?.value?.trim() || '';
+
+                if (!name || !phone || !msg) {
+                    showToast('Please fill in name, phone and message.');
+                    return;
+                }
+
+                const text = `Rhinofence Quote Request%0AName: ${name}%0APhone: ${phone}%0A%0AMessage: ${msg}`.replace(/%0A/g, '\n');
+                const wa = buildWhatsAppLink(text);
+
+                const email = 'rhinofencefecingzimbabwe@gmail.com';
+                const subject = 'Rhinofence Quote Request';
+                const body = `Name: ${name}\nPhone: ${phone}\n\nMessage:\n${msg}`;
+                const mailto = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+                try {
+                    window.open(wa, '_blank', 'noopener');
+                    showToast('Opening WhatsApp...');
+                } catch (err) {
+                    window.location.href = mailto;
+                }
+            });
+        })();
+    </script>
+
+</body>
+</html>
